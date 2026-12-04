@@ -8453,10 +8453,10 @@
             renderCrossReferences(entry.dataset.entryCrossrefs);
             entryContent.innerHTML = entry.innerHTML;
 
-            // Prepend work-in-progress banner
+            // Prepend AI-assistance notice
             const wip = document.createElement('div');
             wip.className = 'mb-6 p-4 bg-amber-50 border border-amber-300 rounded-lg text-sm text-amber-900';
-            wip.innerHTML = '⚠️ <strong>This is a work in progress.</strong> It is being shared online with the hope that if readers have suggestions or corrections, they will <a href="mailto:therishonim@gmail.com" class="underline hover:text-amber-700">please let us know</a>.';
+            wip.innerHTML = '⚠️ <strong>This annotated bibliography was written with AI assistance.</strong> Every citation was either written or checked by a person, but many of the one-sentence summaries were written by Claude (various models). They have been reviewed, but it is likely that mistakes remain; <a href="mailto:therishonim@gmail.com" class="underline hover:text-amber-700">please reach out</a> for corrections or suggestions.';
             entryContent.prepend(wip);
             
             // Show reading pane
